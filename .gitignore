@@ -1,0 +1,26 @@
+# Private material and credentials
+.env
+.env.*
+.aws/
+*.pem
+*.key
+credentials
+credentials.*
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.zip
+evidence/
+report/
+PROJECT_PROGRESS.md
+AWS_RESTORE_GUIDE.md
+BACKUP_MANIFEST.md
+documentation/MASTER_CHECKLIST.md
+documentation/PROJECT_PLAN.md
+documentation/EVIDENCE_REGISTER.md
+configuration/private/
+# Review all tracked outputs and Git history before publishing.
+
+# Private historical notebook with AWS account-specific outputs
+/notebooks/00_Environment_Check.ipynb

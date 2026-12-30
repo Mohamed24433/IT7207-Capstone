@@ -1,0 +1,7 @@
+record_id,Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],expected_behavior,actual,score,predicted,model_version,system_test_pass,classification_correct
+4,L,298.2,308.6,1433,39.5,7,Valid reading returns a class and version,0,0.0007023513899184763,0,ai4i-xgb-4bd8fcba7c77,True,True
+12,H,298.6,309.1,1423,44.3,29,Valid reading returns a class and version,0,0.0014414836186915636,0,ai4i-xgb-4bd8fcba7c77,True,True
+15,L,298.6,309.2,2035,19.6,40,Valid reading returns a class and version,0,0.0012300735106691718,0,ai4i-xgb-4bd8fcba7c77,True,True
+328,L,297.7,308.5,1373,56.7,203,Valid reading returns a class and version,1,0.8575700521469116,1,ai4i-xgb-4bd8fcba7c77,True,True
+848,L,296.4,307.4,2833,5.6,213,Valid reading returns a class and version,1,0.7936167120933533,1,ai4i-xgb-4bd8fcba7c77,True,True
+1163,L,296.9,307.8,1400,57.1,202,Valid reading returns a class and version,1,0.7705802917480469,1,ai4i-xgb-4bd8fcba7c77,True,True

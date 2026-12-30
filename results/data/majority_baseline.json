@@ -1,0 +1,26 @@
+{
+  "chosen_from": "train",
+  "evaluated_on": "validation",
+  "predicted_class": 0,
+  "validation": {
+    "records": 1500,
+    "tn": 1449,
+    "fp": 0,
+    "fn": 51,
+    "tp": 0,
+    "confusion_matrix": [
+      [
+        1449,
+        0
+      ],
+      [
+        51,
+        0
+      ]
+    ],
+    "accuracy": 0.966,
+    "precision_failure": 0.0,
+    "recall_failure": 0.0,
+    "f1_failure": 0.0
+  }
+}

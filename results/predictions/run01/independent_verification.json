@@ -1,0 +1,22 @@
+{
+  "status": "Verified downloaded AWS results against the assigned held-out data",
+  "model_version": "ai4i-xgb-4bd8fcba7c77",
+  "current_model_sha256": "4bd8fcba7c776a7a78e29f75baeeff2916fcef155ec203b88418007379202fc7",
+  "held_out_records_checked": 1500,
+  "distinct_held_out_ids": 1500,
+  "matching_valid_and_recreation_cases": 6,
+  "local_invalid_cases_checked": 4,
+  "training_job": "it7207-run01-train",
+  "batch_jobs": [
+    "it7207-run01-holdout",
+    "it7207-run01-recreation"
+  ],
+  "verification": [
+    "artifact and schema hashes",
+    "raw AWS outputs and ordering",
+    "actual label alignment",
+    "threshold and model version",
+    "scikit-learn metric calculations",
+    "six repeated scores and classes"
+  ]
+}

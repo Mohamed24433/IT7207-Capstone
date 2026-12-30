@@ -1,0 +1,18 @@
+{
+  "planned_job": "it7207-run01-train",
+  "status": "prepared; no SageMaker job launched",
+  "channels": {
+    "train": {
+      "bytes": 262414,
+      "records": 7000,
+      "sha256": "29b754e3d8bc302e5245d6f59442a3b6bb64625cc6d37f1e34310607c08fa1ea",
+      "verified_in_assigned_s3": true
+    },
+    "validation": {
+      "bytes": 56240,
+      "records": 1500,
+      "sha256": "c274aebd5a0c085442403a49cc6d4c6aa90d39b582108224c5ff240b8eeb8033",
+      "verified_in_assigned_s3": true
+    }
+  }
+}

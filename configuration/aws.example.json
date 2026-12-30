@@ -1,0 +1,9 @@
+{
+  "region": "us-east-1",
+  "bucket": "",
+  "prefix": "IT7207_Capstone",
+  "role_arn": "",
+  "image_uri": "",
+  "training_instance": "",
+  "inference_instance": ""
+}

@@ -1,0 +1,32 @@
+{
+  "service": "Amazon SageMaker Batch Transform",
+  "status": "Completed",
+  "job_name": "it7207-run01-holdout",
+  "model_name": "it7207-run01-model-1",
+  "model_version": "ai4i-xgb-4bd8fcba7c77",
+  "model_sha256": "4bd8fcba7c776a7a78e29f75baeeff2916fcef155ec203b88418007379202fc7",
+  "threshold": 0.35,
+  "instance": "ml.m4.xlarge",
+  "instance_count": 1,
+  "records": 1506,
+  "files": {
+    "holdout.csv": {
+      "records": 1500,
+      "input_sha256": "3b8b39245ea23d3f0a49f26989313c431ee06eea7d230f8873825a6876e0114d",
+      "output_sha256": "6e54a5694962f8a937108fd459bf38e779c9a4c3292d013443ff9d2a238a478d",
+      "labels_sha256": "cc542e3cdb6e68c3b30c8600a361eb4ce0b5e3e8ad36b0ad8a9df8020d824f93",
+      "input_bytes": 53215,
+      "output_bytes": 32462
+    },
+    "demo.csv": {
+      "records": 6,
+      "input_sha256": "523b1c568d2f4afef5ec0de0919d901eccd75729b9f4599bdbf39d2171d0a648",
+      "output_sha256": "58842342aa33bd481d7258dff29c6e6506adf8808cba3007abbeed3691ef29e6",
+      "labels_sha256": "89bc6d5de330ef22e9ae77b7a247c19db3421154ce76602d84f717de80f951e9",
+      "input_bytes": 211,
+      "output_bytes": 123
+    }
+  },
+  "wall_seconds": 365.586,
+  "active_seconds": 148.712
+}

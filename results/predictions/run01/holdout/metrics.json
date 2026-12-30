@@ -1,0 +1,48 @@
+{
+  "job_name": "it7207-run01-holdout",
+  "model_version": "ai4i-xgb-4bd8fcba7c77",
+  "threshold": 0.35,
+  "raw_output_sha256": "6e54a5694962f8a937108fd459bf38e779c9a4c3292d013443ff9d2a238a478d",
+  "baseline": {
+    "records": 1500,
+    "tn": 1449,
+    "fp": 0,
+    "fn": 51,
+    "tp": 0,
+    "confusion_matrix": [
+      [
+        1449,
+        0
+      ],
+      [
+        51,
+        0
+      ]
+    ],
+    "accuracy": 0.966,
+    "precision_failure": 0.0,
+    "recall_failure": 0.0,
+    "f1_failure": 0.0
+  },
+  "deployed": {
+    "records": 1500,
+    "tn": 1442,
+    "fp": 7,
+    "fn": 13,
+    "tp": 38,
+    "confusion_matrix": [
+      [
+        1442,
+        7
+      ],
+      [
+        13,
+        38
+      ]
+    ],
+    "accuracy": 0.9866666666666667,
+    "precision_failure": 0.8444444444444444,
+    "recall_failure": 0.7450980392156863,
+    "f1_failure": 0.7916666666666666
+  }
+}

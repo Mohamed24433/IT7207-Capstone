@@ -1,0 +1,9 @@
+{
+  "first_job": "it7207-run01-holdout",
+  "recreated_job": "it7207-run01-recreation",
+  "same_saved_model_sha256": "4bd8fcba7c776a7a78e29f75baeeff2916fcef155ec203b88418007379202fc7",
+  "model_version": "ai4i-xgb-4bd8fcba7c77",
+  "records_compared": 6,
+  "score_absolute_and_relative_tolerance": 1e-06,
+  "all_predictions_match": true
+}

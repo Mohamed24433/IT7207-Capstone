@@ -1,0 +1,24 @@
+{
+  "service": "Amazon SageMaker Batch Transform",
+  "status": "Completed",
+  "job_name": "it7207-run01-recreation",
+  "model_name": "it7207-run01-model-2",
+  "model_version": "ai4i-xgb-4bd8fcba7c77",
+  "model_sha256": "4bd8fcba7c776a7a78e29f75baeeff2916fcef155ec203b88418007379202fc7",
+  "threshold": 0.35,
+  "instance": "ml.m4.xlarge",
+  "instance_count": 1,
+  "records": 6,
+  "files": {
+    "demo.csv": {
+      "records": 6,
+      "input_sha256": "523b1c568d2f4afef5ec0de0919d901eccd75729b9f4599bdbf39d2171d0a648",
+      "output_sha256": "58842342aa33bd481d7258dff29c6e6506adf8808cba3007abbeed3691ef29e6",
+      "labels_sha256": "89bc6d5de330ef22e9ae77b7a247c19db3421154ce76602d84f717de80f951e9",
+      "input_bytes": 211,
+      "output_bytes": 123
+    }
+  },
+  "wall_seconds": 512.711,
+  "active_seconds": 147.681
+}

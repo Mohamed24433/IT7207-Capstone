@@ -1,0 +1,48 @@
+{
+  "status": "Prepared offline. No AWS job or S3 upload occurred in this check.",
+  "training_job_name": "it7207-run01-train",
+  "region": "us-east-1",
+  "image_tag": "1.7-1",
+  "container_runtime": "XGBoost 1.7.4",
+  "training_input_mode": "File",
+  "training_instance_candidate": "ml.m4.xlarge",
+  "batch_transform_instance_candidate": "ml.m4.xlarge",
+  "instance_count": 1,
+  "volume_gb": 10,
+  "max_training_runtime_seconds": 900,
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "aucpr",
+    "max_depth": "4",
+    "eta": "0.10",
+    "num_round": "160",
+    "min_child_weight": "2",
+    "subsample": "0.90",
+    "tree_method": "hist",
+    "seed": "7207"
+  },
+  "training_channels": {
+    "train": {
+      "file": "data/processed/train.csv",
+      "records": 7000,
+      "columns": 9,
+      "sha256": "29b754e3d8bc302e5245d6f59442a3b6bb64625cc6d37f1e34310607c08fa1ea",
+      "class_counts": {
+        "0": 6763,
+        "1": 237
+      }
+    },
+    "validation": {
+      "file": "data/processed/validation.csv",
+      "records": 1500,
+      "columns": 9,
+      "sha256": "c274aebd5a0c085442403a49cc6d4c6aa90d39b582108224c5ff240b8eeb8033",
+      "class_counts": {
+        "0": 1449,
+        "1": 51
+      }
+    }
+  },
+  "schema_sha256": "a69ff09638b9d6c88a1f6b9701e99d668ca41803682dfd369c24ef545dc29149",
+  "validation": "Botocore request schema, API instance enums, file hashes, and target-first CSV order. This does not establish AWS account entitlement."
+}

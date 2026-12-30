@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "fit_split": "train",
+  "fit_rows": 7000,
+  "type_categories": [
+    "L",
+    "M",
+    "H"
+  ],
+  "numeric_units": {
+    "Air temperature [K]": "K",
+    "Process temperature [K]": "K",
+    "Rotational speed [rpm]": "rpm",
+    "Torque [Nm]": "Nm",
+    "Tool wear [min]": "min"
+  },
+  "raw_feature_order": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "encoded_feature_order": [
+    "Type_L",
+    "Type_M",
+    "Type_H",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "target": "Machine failure",
+  "excluded_model_fields": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ]
+}

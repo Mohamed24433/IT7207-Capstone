@@ -1,0 +1,61 @@
+[
+  {
+    "case": "missing_field",
+    "reading": {
+      "Type": "M",
+      "Air temperature [K]": 298.9,
+      "Process temperature [K]": 309.1,
+      "Rotational speed [rpm]": 1475,
+      "Tool wear [min]": 104
+    },
+    "expected": "Missing required field",
+    "actual": "Missing required field: Torque [Nm]",
+    "passed": true,
+    "validated_in": "Python inference client before AWS submission"
+  },
+  {
+    "case": "unsupported_type",
+    "reading": {
+      "Type": "X",
+      "Air temperature [K]": 298.9,
+      "Process temperature [K]": 309.1,
+      "Rotational speed [rpm]": 1475,
+      "Torque [Nm]": 42.7,
+      "Tool wear [min]": 104
+    },
+    "expected": "Unsupported Type",
+    "actual": "Unsupported Type: expected L, M, or H",
+    "passed": true,
+    "validated_in": "Python inference client before AWS submission"
+  },
+  {
+    "case": "non_numeric",
+    "reading": {
+      "Type": "M",
+      "Air temperature [K]": 298.9,
+      "Process temperature [K]": 309.1,
+      "Rotational speed [rpm]": "fast",
+      "Torque [Nm]": 42.7,
+      "Tool wear [min]": 104
+    },
+    "expected": "Non-numeric value",
+    "actual": "Non-numeric value for Rotational speed [rpm]",
+    "passed": true,
+    "validated_in": "Python inference client before AWS submission"
+  },
+  {
+    "case": "non_finite",
+    "reading": {
+      "Type": "M",
+      "Air temperature [K]": "Infinity",
+      "Process temperature [K]": 309.1,
+      "Rotational speed [rpm]": 1475,
+      "Torque [Nm]": 42.7,
+      "Tool wear [min]": 104
+    },
+    "expected": "Non-finite value",
+    "actual": "Non-finite value for Air temperature [K]",
+    "passed": true,
+    "validated_in": "Python inference client before AWS submission"
+  }
+]

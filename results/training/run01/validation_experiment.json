@@ -1,0 +1,75 @@
+{
+  "score_origin": "Local predictions from the saved SageMaker training artifact",
+  "validation_input_sha256": "b4ef377057a236390316c6edd3f8b4733b4705338809067b7943e2c6c104fb76",
+  "score_runtime_seconds": 0.17502929800002676,
+  "threshold_comparison_seconds": 0.0007949069999995118,
+  "majority_baseline": {
+    "records": 1500,
+    "tn": 1449,
+    "fp": 0,
+    "fn": 51,
+    "tp": 0,
+    "confusion_matrix": [
+      [
+        1449,
+        0
+      ],
+      [
+        51,
+        0
+      ]
+    ],
+    "accuracy": 0.966,
+    "precision_failure": 0.0,
+    "recall_failure": 0.0,
+    "f1_failure": 0.0
+  },
+  "comparison": [
+    {
+      "threshold": 0.5,
+      "records": 1500,
+      "tn": 1441,
+      "fp": 8,
+      "fn": 25,
+      "tp": 26,
+      "confusion_matrix": [
+        [
+          1441,
+          8
+        ],
+        [
+          25,
+          26
+        ]
+      ],
+      "accuracy": 0.978,
+      "precision_failure": 0.7647058823529411,
+      "recall_failure": 0.5098039215686274,
+      "f1_failure": 0.611764705882353
+    },
+    {
+      "threshold": 0.35,
+      "records": 1500,
+      "tn": 1438,
+      "fp": 11,
+      "fn": 18,
+      "tp": 33,
+      "confusion_matrix": [
+        [
+          1438,
+          11
+        ],
+        [
+          18,
+          33
+        ]
+      ],
+      "accuracy": 0.9806666666666667,
+      "precision_failure": 0.75,
+      "recall_failure": 0.6470588235294118,
+      "f1_failure": 0.6947368421052632
+    }
+  ],
+  "selected_threshold": 0.35,
+  "model_version": "ai4i-xgb-4bd8fcba7c77"
+}
